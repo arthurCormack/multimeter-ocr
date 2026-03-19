@@ -1,0 +1,8 @@
+services:
+  ocr:
+    build: .
+    volumes:
+      - ./src:/app/src
+      - ./IMG_3052.mov:/app/IMG_3052.mov:ro
+      - ./output:/app/output
+    working_dir: /app
