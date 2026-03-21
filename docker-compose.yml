@@ -5,4 +5,5 @@ services:
       - ./src:/app/src
       - ./IMG_3052.mov:/app/IMG_3052.mov:ro
       - ./output:/app/output
+      - ./selection:/app/selection:ro
     working_dir: /app
